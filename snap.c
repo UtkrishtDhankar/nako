@@ -44,7 +44,7 @@ char *snap_file(const char *file_name)
 	FILE *input_file = fopen(file_name, "r");
 	FILE *object_file = fopen(object_path, "wx");
 	if (object_file != NULL) {
-		char ch;
+		int ch;
 		while ((ch = getc(input_file)) != EOF)
 			putc(ch, object_file);
 
